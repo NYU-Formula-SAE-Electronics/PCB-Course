@@ -41,6 +41,8 @@
         <a href="#assembly" class="nav-link"><span class="nav-icon">3</span> Assembly</a>
         <div class="nav-label">04 / BRING UP</div>
         <a href="#bringup" class="nav-link"><span class="nav-icon">4</span> Bring-up</a>
+        <div class="nav-label">NOTES</div>
+        <a href="#comments-26-27" class="nav-link">Comments for 26-27</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="sidebar-progress"><div class="progress-label"><span>Your checklist</span><strong id="progressNumber">0%</strong></div><div class="progress-track"><div class="progress-fill" id="progressBar"></div></div><small id="progressDescription">Saved in this browser</small></div>
@@ -817,6 +819,20 @@ chmod +x generate-fab.sh
         <div class="part-label" id="bringup"><span class="part-index">PART 04</span><span>BRING-UP</span><span class="part-duration">AFTER ASSEMBLY</span></div>
         <section class="section article" data-section>
           <div class="section-heading"><h2><span class="num">4</span>Bring-up</h2><p>Instructions will be added in late January, when this becomes topical.</p></div>
+        </section>
+        <div class="part-label"><span class="part-index">NOTES</span><span>FOR THE NEXT REVISION</span></div>
+        <section id="comments-26-27" class="section article" data-section>
+          <div class="section-heading"><h2>Comments for 26-27 FSAE PCB Course</h2></div>
+          <h3 class="rules-title">Footprints</h3>
+          <p>Mentioning the footprint for each component in its schematic section would help. When you import a part, I think it already comes with a footprint, but it is worth confirming that footprint. It would also help to talk through the footprint assignment tool as a way to verify that the correct footprint is placed on every part.</p>
+          <h3 class="rules-title">MCU schematic</h3>
+          <p>The MCU schematic should mention pinout more directly. Common pinout signals such as ADC and timer are listed, but it is not explicit which signal goes to which function. That can be overwhelming for someone starting out. For example, an LED should go to a timer channel, and a thermistor should go to <code>ADC_IN</code>, not <code>ADC_EXT</code>, because it is an analog input.</p>
+          <h3 class="rules-title">Power polygons</h3>
+          <p>More on power polygons would help, including images. This may just be my own experience, but drawing power polygons has been a significant part of my work on FSAE PCBs.</p>
+          <h3 class="rules-title">Overall</h3>
+          <p>Overall, the course is good and covers about 90% of what I have learned since I started PCB design for FSAE. Other things worth adding, if you think they belong, are KiCad alignment features, custom settings, and using the software more efficiently. A lot of that comes with time and with curiosity about working faster, but it could still be useful.</p>
+          <p>I came into this course with more knowledge than I assume is expected, so I don't think I will see the gaps that someone new would hit. We should play it by ear and make sure to ask for feedback from the members taking the course.</p>
+          <p class="authors-note-sig">– Porter Kesa</p>
         </section>
       </div>
     </main>
